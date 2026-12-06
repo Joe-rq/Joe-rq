@@ -22,11 +22,6 @@ FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步�
 方法上只调两个旋钮：`V`（确认成本）与 `E`（扩展收益），`I_eff = R × V × E × M`。所有项目同一套做法：先预注册、再冻结规则、跑完再三档验证（成功 / 失败 / 不确定），没有证据就是“未测量”。
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Joe-rq&show_icons=true&theme=transparent&hide_border=true&count_private=false" alt="GitHub stats" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joe-rq&layout=compact&theme=transparent&hide_border=true" alt="Top languages" height="150">
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
@@ -77,10 +72,10 @@ FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步�
 
 ## ⚖️ 我的工程原则
 
-**1. 能确定性解决的，不默认交给 LLM。**
-**2. 先预注册、再冻结、跑完再验证。**假设和判据跑前定死，成功 / 失败 / 不确定三档裁决，证据链可复现、可追溯、可审计 —— 没有证据就是“未测量”。
-**3. 没有 Eval，就不要轻易相信 Demo。**结论必须附带证据链。
-**4. 最终交付的是系统，不是 Prompt。**Spec、Harness、Eval、部署、知识转移 —— 目标是下一位接手者（人或 Agent）能继续运行、测试和迭代。
+1. **能确定性解决的，不默认交给 LLM。**
+2. **先预注册、再冻结、跑完再验证。**假设和判据跑前定死，成功 / 失败 / 不确定三档裁决，证据链可复现、可追溯、可审计 —— 没有证据就是“未测量”。
+3. **没有 Eval，就不要轻易相信 Demo。**结论必须附带证据链。
+4. **最终交付的是系统，不是 Prompt。**Spec、Harness、Eval、部署、知识转移 —— 目标是下一位接手者（人或 Agent）能继续运行、测试和迭代。
 
 ## 👀 现在关注
 

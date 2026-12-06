@@ -1,71 +1,94 @@
-# 有些急性子 · Joe-rq
+![Joe-rq — Hybrid-Intelligence Autonomous Systems](assets/banner.webp)
 
-**AI-native FDE / AI Systems Builder** —— 从真实业务现场出发，把 AI 做成**可控、可评测、可交付、可持续迭代**的系统。
+<p align="center">
+  <a href="https://github.com/Joe-rq?tab=repositories"><img src="https://img.shields.io/badge/50-public%20repos-000000?style=flat-square" alt="50 public repos"></a>
+  <img src="https://img.shields.io/github/followers/Joe-rq?style=flat-square&color=000000" alt="followers">
+  <img src="https://img.shields.io/badge/focus-hybrid%20intelligence-000000?style=flat-square" alt="focus">
+  <img src="https://img.shields.io/badge/method-prereg%20%E2%86%92%20freeze%20%E2%86%92%20verify-000000?style=flat-square" alt="method">
+</p>
 
-3 年+ 医疗信息化一线交付（HIS / LIS / PACS / 医保），习惯先问：真实问题是什么、系统边界在哪里、如何验收、出问题如何回退——现在把这套交付方法延伸到模型、Agent、Harness 与 Eval。
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=000000&center=true&vCenter=true&width=560&lines=%E5%85%88%E6%8E%A2%E7%B4%A2%E8%BE%B9%E7%95%8C%EF%BC%8C%E5%86%8D%E6%8A%8A%E8%BE%B9%E7%95%8C%E8%90%BD%E6%88%90%E7%B3%BB%E7%BB%9F%E3%80%82;Human+at+both+ends+%C2%B7+Machine+in+the+middle;No+evidence+%3D+not+measured" alt="typing">
+</p>
 
-## 我在构建什么
+---
 
-一条逐渐收敛的 AI Systems Engineering 路径：
+## 🧭 定位
 
-| 层级 | 关注的问题 | 代表项目 |
+**混合智能自主系统设计者** —— 先探索人与 AI 的协作边界，再把边界落成能长期自主工作的系统。
+
+FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步是设计系统本身 —— 人只在两头，前端定意图、定假设、定“什么叫通过”，后端看证据、担责任；中间的生成与验证交给机器。混合智能是设计方法，自主系统是交付物。
+
+方法上只调两个旋钮：`V`（确认成本）与 `E`（扩展收益），`I_eff = R × V × E × M`。所有项目同一套做法：先预注册、再冻结规则、跑完再三档验证（成功 / 失败 / 不确定），没有证据就是“未测量”。
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Joe-rq&show_icons=true&theme=transparent&hide_border=true&count_private=false" alt="GitHub stats" height="150">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joe-rq&layout=compact&theme=transparent&hide_border=true" alt="Top languages" height="150">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Modal-000000?style=flat-square" alt="Modal">
+</p>
+
+---
+
+## 🔬 现在在做的三件事
+
+三个验证载体，共通问题都是：什么时候该人核对、什么时候可交给机器自主跑，切换的触发条件是什么。
+
+| 载体 | 在探什么 | 关键数字 |
 |---|---|---|
-| **模型** | 决策模型、后训练、模型行为 | [ReJev](https://github.com/Joe-rq/ReJev) |
-| **Agent** | Tools、Router、确定性与生成式协同 | [EduAssistant](https://github.com/Joe-rq/EduAssistant) |
-| **Harness** | Spec、边界、Review、QA、交付治理 | [harness-lab](https://github.com/Joe-rq/harness-lab) |
-| **Eval** | 受控评测、证据链、可复现 | [MedMirror](https://github.com/Joe-rq/MedMirror) |
-| **Delivery** | 从需求发现到部署、采用与复用 | [MediAppHub](https://github.com/Joe-rq/MediAppHub) |
+| **[unlimited-svg-cad](https://github.com/Joe-rq/unlimited-svg-cad)** — CAD 图转 SVG，几何保真度微调 | 找基模型“在哪里不够”，再针对那个弱点微调，而不是在简单数据上继续刷分 | 基线可渲染率 0.980 · 线 F1 0.8739 · A+C 11/50 → 目标 ≤5/50 |
+| **[ai-factor-lab](https://github.com/Joe-rq/ai-factor-lab)** — 可审计的自主研究系统 | 研究本身可不可信：假设先冻结，证据再说话 | 账本 · 预注册 · 阳性对照 · 三档裁决 · 合成数据起步；配套 [scinet-factor-validation](https://github.com/Joe-rq/scinet-factor-validation) 密封 Sharpe 4.18 |
+| **[ReJev](https://github.com/Joe-rq/ReJev)** — 轻量决策模型后训练 | 决策模型如何训练、能力结论如何被可靠证明 | **51.11% → 80.50%（+29.39pp）· 1,892 题封存留出集 · 0% 无效输出 · $5.31** |
 
-## 代表项目
+---
 
-### [ReJev](https://github.com/Joe-rq/ReJev) — 轻量决策模型后训练
+## 🧩 支撑层
 
-基于 MiniCPM5-2B，独立复现 Jev 风格选项决策模型的训练与评测流程。重点不是「复刻 Jev」，而是通过完整受控实验，理解决策模型如何训练、模型能力结论如何被可靠证明。
+- **[harness-lab](https://github.com/Joe-rq/harness-lab)** — AI Coding 交付治理：需求生命周期、范围门禁、Review / QA / Ship 证据链。41 个零依赖治理脚本 · 6 个 Agent Skill · 97 条 REQ 自举验证。
+- **[agent-traj-bench](https://github.com/Joe-rq/agent-traj-bench)** — 从真实 AI 编程会话里挖出的可验证修复任务（种子集），用来评测 Agent 的真实修复能力，而不是 Demo。
 
-**51.11% → 80.50%（+29.39pp）· 1,892 题封存留出集 · 0% 无效输出 · 训练成本 $5.31**
+## 🏥 背景：从医疗信息化交付来
 
-### [MedMirror](https://github.com/Joe-rq/MedMirror) — 可复核的医疗大模型 Eval 工作流
+3 年+ 医疗信息化一线交付（HIS / LIS / PACS / 医保），习惯先问：真实问题是什么、系统边界在哪里、如何验收、出问题如何回退。这段经历现在是背景，不是主线。
 
-面向大模型呈现差异研究：受控协议、有界追问、来源查证、Evidence Package。重点不是让模型「回答一次」，而是让整个评测过程可以复现、追溯、审计。
+- **[MedMirror](https://github.com/Joe-rq/MedMirror)** — 可复核的医疗大模型 Eval 工作流：受控协议、有界追问、来源查证、Evidence Package。30 条真实模型试次 · 284 项离线测试。
+- **[MediAppHub](https://github.com/Joe-rq/MediAppHub)** — 独立交付的医疗产品：19 张表 · 17 个 API · 50+ 项测试 · 2 名真实用户持续使用至今。
 
-**30 条真实模型试次 · 284 项离线测试 · 预算硬闸 + CI 四闸**
+---
 
-### [harness-lab](https://github.com/Joe-rq/harness-lab) — AI Coding 交付治理 Harness
+## 📦 公开仓库
 
-AI Coding 让开发变快，也带来需求漂移、Agent 越界、Review 无据、QA 缺证据。harness-lab 把需求生命周期、范围门禁、Review/QA/Ship 证据链固化为脚本与 Skill——当 AI 成为软件生产主体之一，工程体系必须跟上。
+共 **50 个自主公开仓库（不含 fork，不含私人仓库）**，按主题列出主要的，完整列表见 [Repositories](https://github.com/Joe-rq?tab=repositories)。
 
-**41 个零依赖治理脚本 · 6 个 Agent Skill · 97 条 REQ 自举验证**
+**研究 / 评测：** [unlimited-svg-cad](https://github.com/Joe-rq/unlimited-svg-cad) · [ai-factor-lab](https://github.com/Joe-rq/ai-factor-lab) · [scinet-factor-validation](https://github.com/Joe-rq/scinet-factor-validation) · [ReJev](https://github.com/Joe-rq/ReJev) · [MedMirror](https://github.com/Joe-rq/MedMirror) · [iris-eval](https://github.com/Joe-rq/iris-eval) · [academic-paper-workflow](https://github.com/Joe-rq/academic-paper-workflow) · [chi-bench-dsh](https://github.com/Joe-rq/chi-bench-dsh)
 
-## 从实验到真实交付
+**Agent / Harness：** [harness-lab](https://github.com/Joe-rq/harness-lab) · [agent-traj-bench](https://github.com/Joe-rq/agent-traj-bench) · [agent-flow-lite](https://github.com/Joe-rq/agent-flow-lite) · [EduAssistant](https://github.com/Joe-rq/EduAssistant) · [dsh-research-agent](https://github.com/Joe-rq/dsh-research-agent) · [lesson-design-agent](https://github.com/Joe-rq/lesson-design-agent) · [studymate-agent](https://github.com/Joe-rq/studymate-agent) · [rag-agent-showcase](https://github.com/Joe-rq/rag-agent-showcase) · [harness-practice](https://github.com/Joe-rq/harness-practice)
 
-### [MediAppHub](https://github.com/Joe-rq/MediAppHub) — 独立交付的医疗产品
+**交付 / 工具：** [MediAppHub](https://github.com/Joe-rq/MediAppHub) · [fde-delivery-os](https://github.com/Joe-rq/fde-delivery-os) · [ai-native-delivery-workbench](https://github.com/Joe-rq/ai-native-delivery-workbench) · [travel-reimbursement-agent](https://github.com/Joe-rq/travel-reimbursement-agent) · [drg-compliance-copilot](https://github.com/Joe-rq/drg-compliance-copilot) · [skills](https://github.com/Joe-rq/skills) · [siyuan-llm-wiki](https://github.com/Joe-rq/siyuan-llm-wiki) · [mcp-server-wechat](https://github.com/Joe-rq/mcp-server-wechat)
 
-一家客户医院信息科的真实需求，等不到厂商排期。我独立完成需求沟通、产品设计、开发测试与院内 Docker 部署，并完成知识转移——信息科可以脱离我自主迭代。
+---
 
-**19 张表 · 17 个 API · 50+ 项测试 · 2 名真实用户持续使用至今**
-
-## 我的工程原则
+## ⚖️ 我的工程原则
 
 **1. 能确定性解决的，不默认交给 LLM。**
-EduAssistant 用「规则 → 工具 → 生成」三层路由，把确定性问题从 LLM 路径上剥离：11 个工具、23 项测试、40 case × 4 领域 Benchmark。
+**2. 没有 Eval，就不要轻易相信 Demo。**结论必须附带证据链。
+**3. 最终交付的是系统，不是 Prompt。**Spec、Harness、Eval、部署、知识转移 —— 目标是下一位接手者（人或 Agent）能继续运行、测试和迭代。
 
-**2. 没有 Eval，就不要轻易相信 Demo。**
-ReJev 用封存留出集和统计检验，MedMirror 保留完整 Run Archive 与来源证据——结论必须附带证据链。
+## 👀 现在关注
 
-**3. 最终交付的是系统，不是 Prompt。**
-Spec、Harness、Eval、部署、知识转移——目标是下一位接手者（人或 Agent）能继续运行、测试和迭代。
+混合智能人机协作 · CAD 图转 SVG · 因子挖掘 · 自主系统的可审计性
 
-## 更多项目
-
-[iris-eval](https://github.com/Joe-rq/iris-eval) · [fde-delivery-os](https://github.com/Joe-rq/fde-delivery-os) · [ai-native-delivery-workbench](https://github.com/Joe-rq/ai-native-delivery-workbench) · [travel-reimbursement-agent](https://github.com/Joe-rq/travel-reimbursement-agent) · [lesson-design-agent](https://github.com/Joe-rq/lesson-design-agent)
-
-## 现在关注
-
-决策模型与后训练 · Agent Harness · Eval-driven Development · FDE 与企业 AI 交付
-
-## 联系方式
+## 📫 联系方式
 
 - GitHub: [@Joe-rq](https://github.com/Joe-rq)
 - Email: [qrq-hit@foxmail.com](mailto:qrq-hit@foxmail.com)
+- 个人站：[joe-rq.github.io](https://joe-rq.github.io)
 
-> 从问题判断到真实采用，对完整交付负责。
+> 先探索边界，再把边界落成系统。

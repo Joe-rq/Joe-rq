@@ -44,6 +44,18 @@ FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步�
 
 ---
 
+## ⚡ 推理系统
+
+同一套做法用在 LLM 推理上：先量出硬件真正把时间花在哪，再决定改哪一段；每个吞吐数字都能用一条命令重算。
+
+| 项目 | 做了什么 | 实测 |
+|---|---|---|
+| **[minicpm-infer-lab](https://github.com/Joe-rq/minicpm-infer-lab)** — MiniCPM5-2B 在两款国产加速卡上的 attention 优化（FlagOS 开放计算全球挑战赛 S2） | 沐曦 C500：每层重复的序列长度准备，改成每步做一次；天数 BI-V150：prefill 的 Q 分块从 2 调到 16 | 16K 总吞吐 **+5.95%**（95% 区间 +5.40% 至 +6.51%）和 **+46.4%**（三窗均值），同条件配对自测；组委会复测：天数 +56.79%，沐曦 +4.56%（均值） |
+
+技术报告、补丁、配对数据和复核脚本都在仓里。另有 **PascalInfer**（进行中，仓库暂未公开）：16 GB 内存、2 GiB 显存的笔记本上的端侧推理实验，用 C++ 做固定 token 回放，用 Python 做 CPU / Vulkan 配对测量，已跑通 MiniCPM5-1B 与 15B MoE 的短请求实验。
+
+---
+
 ## 🧩 支撑层
 
 - **[harness-lab](https://github.com/Joe-rq/harness-lab)** — AI Coding 交付治理：需求生命周期、范围门禁、Review / QA / Ship 证据链。41 个零依赖治理脚本 · 6 个 Agent Skill · 97 条 REQ 自举验证。
@@ -62,6 +74,8 @@ FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步�
 
 共 **50 个自主公开仓库（不含 fork，不含私人仓库）**，按主题列出主要的，完整列表见 [Repositories](https://github.com/Joe-rq?tab=repositories)。
 
+**推理系统：** [minicpm-infer-lab](https://github.com/Joe-rq/minicpm-infer-lab)
+
 **研究 / 评测：** [unlimited-svg-cad](https://github.com/Joe-rq/unlimited-svg-cad) · [ai-factor-lab](https://github.com/Joe-rq/ai-factor-lab) · [scinet-factor-validation](https://github.com/Joe-rq/scinet-factor-validation) · [ReJev](https://github.com/Joe-rq/ReJev) · [MedMirror](https://github.com/Joe-rq/MedMirror) · [iris-eval](https://github.com/Joe-rq/iris-eval) · [academic-paper-workflow](https://github.com/Joe-rq/academic-paper-workflow) · [chi-bench-dsh](https://github.com/Joe-rq/chi-bench-dsh)
 
 **Agent / Harness：** [harness-lab](https://github.com/Joe-rq/harness-lab) · [agent-traj-bench](https://github.com/Joe-rq/agent-traj-bench) · [agent-flow-lite](https://github.com/Joe-rq/agent-flow-lite) · [EduAssistant](https://github.com/Joe-rq/EduAssistant) · [dsh-research-agent](https://github.com/Joe-rq/dsh-research-agent) · [lesson-design-agent](https://github.com/Joe-rq/lesson-design-agent) · [studymate-agent](https://github.com/Joe-rq/studymate-agent) · [rag-agent-showcase](https://github.com/Joe-rq/rag-agent-showcase) · [harness-practice](https://github.com/Joe-rq/harness-practice)
@@ -79,12 +93,11 @@ FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步�
 
 ## 👀 现在关注
 
-混合智能人机协作 · CAD 图转 SVG · 因子挖掘 · 自主系统的可审计性
+混合智能人机协作 · CAD 图转 SVG · 因子挖掘 · 自主系统的可审计性 · LLM 推理系统
 
 ## 📫 联系方式
 
 - GitHub: [@Joe-rq](https://github.com/Joe-rq)
 - Email: [qrq-hit@foxmail.com](mailto:qrq-hit@foxmail.com)
-- 个人站：[joe-rq.github.io](https://joe-rq.github.io)
 
 > 先探索边界，再把边界落成系统。

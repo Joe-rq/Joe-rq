@@ -1,7 +1,8 @@
 ![Joe-rq — Hybrid-Intelligence Autonomous Systems](assets/banner.webp)
 
 <p align="center">
-  <a href="https://github.com/Joe-rq?tab=repositories"><img src="https://img.shields.io/badge/50-public%20repos-000000?style=flat-square" alt="50 public repos"></a>
+  <a href="https://github.com/Joe-rq?tab=repositories"><img src="https://img.shields.io/badge/54-public%20repos-000000?style=flat-square" alt="54 public repos"></a>
+  <a href="https://joe-rq.github.io"><img src="https://img.shields.io/badge/personal%20site-joe--rq.github.io-14262b?style=flat-square" alt="personal site"></a>
   <img src="https://img.shields.io/github/followers/Joe-rq?style=flat-square&color=000000" alt="followers">
   <img src="https://img.shields.io/badge/focus-hybrid%20intelligence-000000?style=flat-square" alt="focus">
   <img src="https://img.shields.io/badge/method-prereg%20%E2%86%92%20freeze%20%E2%86%92%20verify-000000?style=flat-square" alt="method">
@@ -38,9 +39,9 @@ FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步�
 
 | 载体 | 在探什么 | 关键数字 |
 |---|---|---|
-| **[unlimited-svg-cad](https://github.com/Joe-rq/unlimited-svg-cad)** — CAD 图转 SVG，几何保真度微调 | 找基模型“在哪里不够”，再针对那个弱点微调，而不是在简单数据上继续刷分 | 基线可渲染率 0.980 · 线 F1 0.8739 · A+C 11/50 → 目标 ≤5/50 |
+| **[unlimited-svg-cad](https://github.com/Joe-rq/unlimited-svg-cad)** — CAD 工程图转 SVG / DXF 工作台 | 监督微调与自蒸馏未过质量门槛后，转向推理时选优与几何校验（先探边界，再换可证实的路） | 36 张确认图平均渲染 F1 **0.9969** · 严重退化 **0/36**（能力来自推理选优，非自训模型） |
 | **[ai-factor-lab](https://github.com/Joe-rq/ai-factor-lab)** — 可审计的自主研究系统 | 研究本身可不可信：假设先冻结，证据再说话 | 账本 · 预注册 · 阳性对照 · 三档裁决 · 合成数据起步；配套 [scinet-factor-validation](https://github.com/Joe-rq/scinet-factor-validation) 密封 Sharpe 4.18 |
-| **[ReJev](https://github.com/Joe-rq/ReJev)** — 轻量决策模型后训练 | 决策模型如何训练、能力结论如何被可靠证明 | **51.11% → 80.50%（+29.39pp）· 1,892 题封存留出集 · 0% 无效输出 · $5.31** |
+| **[ReJev](https://github.com/Joe-rq/ReJev)** — 轻量决策模型后训练 | 决策模型如何训练、能力结论如何被可靠证明 | **52.32% → 80.27%**（四 seed 均值，SD 1.78pp）· 独立 test2 **3,800 题** · 四随机种子方差验证 |
 
 ---
 
@@ -58,7 +59,7 @@ FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步�
 
 ## 🧩 支撑层
 
-- **[harness-lab](https://github.com/Joe-rq/harness-lab)** — AI Coding 交付治理：需求生命周期、范围门禁、Review / QA / Ship 证据链。41 个零依赖治理脚本 · 6 个 Agent Skill · 97 条 REQ 自举验证。
+- **[harness-lab](https://github.com/Joe-rq/harness-lab)** — AI Coding 交付治理：需求全生命周期追踪、范围门禁（可选 PreToolUse 钩子硬阻断无活跃需求或越界写入）、Review / QA / Ship 证据链随 Git 落盘，零第三方运行依赖。
 - **[agent-traj-bench](https://github.com/Joe-rq/agent-traj-bench)** — 从真实 AI 编程会话里挖出的可验证修复任务（种子集），用来评测 Agent 的真实修复能力，而不是 Demo。
 
 ## 🏥 背景：从医疗信息化交付来
@@ -72,7 +73,7 @@ FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步�
 
 ## 📦 公开仓库
 
-共 **50 个自主公开仓库（不含 fork，不含私人仓库）**，按主题列出主要的，完整列表见 [Repositories](https://github.com/Joe-rq?tab=repositories)。
+共 **54 个公开仓库（不含 fork，不含私人仓库）**，按主题列出主要的，完整列表见 [Repositories](https://github.com/Joe-rq?tab=repositories)。
 
 **推理系统：** [minicpm-infer-lab](https://github.com/Joe-rq/minicpm-infer-lab)
 
@@ -97,7 +98,9 @@ FDE 是过渡角色：人在现场把模型接进真实工作流。往前一步�
 
 ## 📫 联系方式
 
+- 个人主页（作品与证据链总览）: [joe-rq.github.io](https://joe-rq.github.io)
 - GitHub: [@Joe-rq](https://github.com/Joe-rq)
+- Hugging Face: [@joe-q](https://huggingface.co/joe-q)
 - Email: [qrq-hit@foxmail.com](mailto:qrq-hit@foxmail.com)
 
 > 先探索边界，再把边界落成系统。
